@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Busca de Filmes - OMDb API</title>
+    <link rel="stylesheet" href="estilo.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Busca de Filmes (OMDb API)</h1>
+            <p>Busque filmes, séries ou episódios diretamente da API OMDb.</p>
+        </header>
+
+        <section id="filtros">
+            <h2>Filtros de Busca</h2>
+            <div class="barra-filtros">
+                <input id="campo-busca" type="text" placeholder="Digite o título..." />
+
+                <select id="filtro-tipo">
+                    <option value="">Todos</option>
+                    <option value="movie">Filme</option>
+                    <option value="series">Série</option>
+                    <option value="episode">Episódio</option>
+                </select>
+
+                <input id="filtro-ano" type="number" placeholder="Ano (ex: 2020)" min="1900" max="2025" />
+
+                <input id="limite" type="number" value="10" min="1" max="50" title="Limitar resultados" />
+
+                <button id="botao-buscar" onclick="buscarFilmes()">🔍 Buscar</button>
+            </div>
+            <p id="mensagem-status" class="status"></p>
+        </section>
+
+        <section id="container-resultados">
+            <h2>Resultados</h2>
+            <div id="lista-resultados" class="grade"></div>
+        </section>
+
+        <footer>
+            <p>Desenvolvido por Carolina & Camila — 2025</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
